@@ -2,7 +2,7 @@
 
 **By Sarder Tanvir Ahmed** · v1.0.0 · Copyright © 2026 Sarder Tanvir Ahmed · [MIT License](LICENSE)
 
-Reads **published .NET web apps zipped with a `.nupkg` extension** (e.g. `tsa.cms.app.20261119.1.24thnovember.nupkg`, containing `wwwroot/<Project>.Web.deps.json`) and:
+Reads **published .NET web apps zipped with a `.nupkg` extension** (e.g.  containing `wwwroot/<Project>.Web.deps.json`) and:
 
 - **Report**: lists every NuGet package the app ships with (version, direct or transitive, who requires it).
 - **Compare**: takes an old and a new release and shows what changed (packages up/downgraded/added/removed, runtime change, major-version jumps, file changes).
