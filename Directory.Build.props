@@ -1,0 +1,12 @@
+<Project>
+  <!-- Applies to every project under this folder: shows up in the .exe/.dll properties (Details tab). -->
+  <PropertyGroup>
+    <Product>NupkgTools</Product>
+    <Company>Sarder Tanvir Ahmed</Company>
+    <Authors>Sarder Tanvir Ahmed</Authors>
+    <Copyright>Copyright © 2026 Sarder Tanvir Ahmed. Licensed under the MIT License.</Copyright>
+    <Description>Reports on and compares published .NET web apps zipped as .nupkg (package lists, release differences).</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+</Project>
